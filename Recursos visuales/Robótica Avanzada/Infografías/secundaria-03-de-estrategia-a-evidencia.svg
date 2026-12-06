@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">De estrategia a evidencia</title>
+  <desc id="desc">Una comparación justa cambia una variable, mantiene las demás condiciones y repite pruebas antes de concluir si una versión mejora.</desc>
+  <rect width="1200" height="675" fill="#F4F7FB"/>
+  <rect width="1200" height="116" fill="#16324F"/>
+  <text x="54" y="52" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700">DE ESTRATEGIA A EVIDENCIA</text>
+  <text x="54" y="88" fill="#D9EAF4" font-family="Segoe UI, Arial, sans-serif" font-size="22">Una mejora necesita una prueba justa y repetible.</text>
+
+  <rect x="48" y="150" width="260" height="390" rx="22" fill="#FFFFFF" stroke="#D8E2ED" stroke-width="3"/>
+  <circle cx="178" cy="234" r="52" fill="#EAF0FB"/>
+  <path d="M152 236h52m-18-18 18 18-18 18" fill="none" stroke="#5477B8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="178" y="326" text-anchor="middle" fill="#16324F" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">PREGUNTA</text>
+  <text x="178" y="373" text-anchor="middle" fill="#526579" font-family="Segoe UI, Arial, sans-serif" font-size="18">¿La versión B</text>
+  <text x="178" y="400" text-anchor="middle" fill="#526579" font-family="Segoe UI, Arial, sans-serif" font-size="18">mejora a la A?</text>
+
+  <path d="M310 344h36m-12-12 14 12-14 12" fill="none" stroke="#8A9BAD" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="358" y="150" width="260" height="390" rx="22" fill="#FFFFFF" stroke="#D8E2ED" stroke-width="3"/>
+  <circle cx="488" cy="234" r="52" fill="#FFF4D6"/>
+  <path d="M457 234h62M488 203v62" stroke="#E9A938" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="488" cy="234" r="17" fill="#FFFFFF" stroke="#E9A938" stroke-width="5"/>
+  <text x="488" y="326" text-anchor="middle" fill="#16324F" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">UNA VARIABLE</text>
+  <text x="488" y="373" text-anchor="middle" fill="#526579" font-family="Segoe UI, Arial, sans-serif" font-size="18">Cambia solo un factor,</text>
+  <text x="488" y="400" text-anchor="middle" fill="#526579" font-family="Segoe UI, Arial, sans-serif" font-size="18">por ejemplo, un umbral.</text>
+
+  <path d="M620 344h36m-12-12 14 12-14 12" fill="none" stroke="#8A9BAD" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="668" y="150" width="260" height="390" rx="22" fill="#FFFFFF" stroke="#D8E2ED" stroke-width="3"/>
+  <circle cx="798" cy="234" r="52" fill="#E9F5F3"/>
+  <path d="M770 207h56v54h-56z" fill="none" stroke="#2A9D8F" stroke-width="6"/>
+  <path d="M779 220h38m-38 14h38m-38 14h24" stroke="#2A9D8F" stroke-width="4" stroke-linecap="round"/>
+  <text x="798" y="326" text-anchor="middle" fill="#16324F" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">MISMAS CONDICIONES</text>
+  <text x="798" y="373" text-anchor="middle" fill="#526579" font-family="Segoe UI, Arial, sans-serif" font-size="18">Robot, superficie</text>
+  <text x="798" y="400" text-anchor="middle" fill="#526579" font-family="Segoe UI, Arial, sans-serif" font-size="18">y posición inicial.</text>
+
+  <path d="M930 344h36m-12-12 14 12-14 12" fill="none" stroke="#8A9BAD" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="978" y="150" width="174" height="390" rx="22" fill="#FFFFFF" stroke="#D8E2ED" stroke-width="3"/>
+  <circle cx="1065" cy="234" r="52" fill="#FCE9E8"/>
+  <g fill="#D65A56">
+    <circle cx="1042" cy="219" r="10"/><circle cx="1065" cy="219" r="10"/><circle cx="1088" cy="219" r="10"/>
+    <circle cx="1042" cy="247" r="10"/><circle cx="1065" cy="247" r="10"/><circle cx="1088" cy="247" r="10"/>
+  </g>
+  <text x="1065" y="326" text-anchor="middle" fill="#16324F" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700">REPETIR</text>
+  <text x="1065" y="373" text-anchor="middle" fill="#526579" font-family="Segoe UI, Arial, sans-serif" font-size="18">A / B</text>
+  <text x="1065" y="400" text-anchor="middle" fill="#526579" font-family="Segoe UI, Arial, sans-serif" font-size="18">varias veces.</text>
+
+  <rect x="48" y="566" width="1104" height="62" rx="18" fill="#EAF0FB"/>
+  <text x="600" y="605" text-anchor="middle" fill="#16324F" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">Una prueba aislada no demuestra una mejora: registra, compara y declara límites.</text>
+</svg>

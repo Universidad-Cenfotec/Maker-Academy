@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Lecturas, calibración y umbrales</title>
+  <desc id="desc">Cuatro etapas distinguen una lectura, la calibración en una condición conocida, la comparación con un umbral y la interpretación incierta.</desc>
+  <rect width="1200" height="675" fill="#F4F7FB"/>
+  <rect width="1200" height="116" fill="#16324F"/>
+  <text x="54" y="52" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700">DE LA LECTURA A LA INTERPRETACIÓN</text>
+  <text x="54" y="88" fill="#D9EAF4" font-family="Segoe UI, Arial, sans-serif" font-size="22">Medir es observar; inferir es proponer qué significa.</text>
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="42" y="150" width="264" height="390" rx="22" fill="#FFFFFF" stroke="#D8E2ED" stroke-width="3"/>
+    <circle cx="174" cy="236" r="52" fill="#EAF0FB"/>
+    <path d="M142 245h64m-54-16h44m-35-16h26" stroke="#5477B8" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="174" cy="198" r="8" fill="#5477B8"/>
+    <text x="174" y="326" text-anchor="middle" fill="#16324F" font-size="24" font-weight="700">LECTURA</text>
+    <text x="174" y="366" text-anchor="middle" fill="#526579" font-size="18">¿Qué valor</text>
+    <text x="174" y="392" text-anchor="middle" fill="#526579" font-size="18">observé?</text>
+    <path d="M278 342h26m-11-12 13 12-13 12" fill="none" stroke="#8A9BAD" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="336" y="150" width="264" height="390" rx="22" fill="#FFFFFF" stroke="#D8E2ED" stroke-width="3"/>
+    <circle cx="468" cy="236" r="52" fill="#E9F5F3"/>
+    <path d="M430 259v-26l22-18 20 17 20-23 19 13" fill="none" stroke="#2A9D8F" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="430" cy="259" r="6" fill="#2A9D8F"/><circle cx="472" cy="232" r="6" fill="#2A9D8F"/><circle cx="511" cy="222" r="6" fill="#2A9D8F"/>
+    <text x="468" y="326" text-anchor="middle" fill="#16324F" font-size="24" font-weight="700">CALIBRAR</text>
+    <text x="468" y="366" text-anchor="middle" fill="#526579" font-size="18">¿Cómo responde</text>
+    <text x="468" y="392" text-anchor="middle" fill="#526579" font-size="18">en algo conocido?</text>
+    <path d="M572 342h26m-11-12 13 12-13 12" fill="none" stroke="#8A9BAD" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="630" y="150" width="264" height="390" rx="22" fill="#FFFFFF" stroke="#D8E2ED" stroke-width="3"/>
+    <circle cx="762" cy="236" r="52" fill="#FFF4D6"/>
+    <path d="M726 263h72M730 248h17m10 0h17m10 0h17M730 224h17m10 0h17m10 0h17M730 207h17m10 0h17m10 0h17" stroke="#E9A938" stroke-width="7" stroke-linecap="round"/>
+    <path d="M766 198v70" stroke="#D65A56" stroke-width="5" stroke-dasharray="7 7"/>
+    <text x="762" y="326" text-anchor="middle" fill="#16324F" font-size="24" font-weight="700">UMBRAL</text>
+    <text x="762" y="366" text-anchor="middle" fill="#526579" font-size="18">¿Qué regla separa</text>
+    <text x="762" y="392" text-anchor="middle" fill="#526579" font-size="18">estos grupos?</text>
+    <path d="M866 342h26m-11-12 13 12-13 12" fill="none" stroke="#8A9BAD" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="924" y="150" width="234" height="390" rx="22" fill="#FFFFFF" stroke="#D8E2ED" stroke-width="3"/>
+    <circle cx="1041" cy="236" r="52" fill="#FCE9E8"/>
+    <path d="M1041 196l35 13v27c0 25-16 42-35 52-19-10-35-27-35-52v-27z" fill="#D65A56"/>
+    <path d="M1027 236l10 10 20-23" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1041" y="326" text-anchor="middle" fill="#16324F" font-size="22" font-weight="700">INTERPRETAR</text>
+    <text x="1041" y="366" text-anchor="middle" fill="#526579" font-size="18">¿Qué condición</text>
+    <text x="1041" y="392" text-anchor="middle" fill="#526579" font-size="18">parece indicar?</text>
+  </g>
+  <rect x="42" y="566" width="1116" height="62" rx="18" fill="#EAF0FB"/>
+  <text x="600" y="605" text-anchor="middle" fill="#16324F" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">La lectura es evidencia, no certeza. Los valores cambian según sensor y condiciones.</text>
+</svg>
