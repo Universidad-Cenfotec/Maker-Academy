@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">¿Qué le dice un sensor al robot?</title>
+  <desc id="desc">Una pista se convierte en señal y luego una regla indica una respuesta; una señal no decide por sí sola.</desc>
+  <rect width="1200" height="675" fill="#F4F7FB"/>
+  <rect width="1200" height="112" fill="#16324F"/>
+  <text x="54" y="52" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700">DEL SENSOR A LA RESPUESTA</text>
+  <text x="54" y="88" fill="#D9EAF4" font-family="Segoe UI, Arial, sans-serif" font-size="22">Una señal es una pista; la regla indica qué hacer.</text>
+  <g>
+    <rect x="50" y="180" width="320" height="300" rx="24" fill="#FFFFFF" stroke="#D8E2ED" stroke-width="3"/>
+    <circle cx="210" cy="245" r="48" fill="#FFF1D1"/>
+    <path d="M190 254 l20-38 20 38z" fill="#E9A938"/>
+    <rect x="199" y="254" width="22" height="24" rx="4" fill="#E9A938"/>
+    <text x="105" y="332" fill="#16324F" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700">1. UNA PISTA</text>
+    <text x="92" y="373" fill="#526579" font-family="Segoe UI, Arial, sans-serif" font-size="20">Hay un objeto</text>
+    <text x="103" y="402" fill="#526579" font-family="Segoe UI, Arial, sans-serif" font-size="20">delante del robot.</text>
+    <text x="91" y="446" fill="#C77C14" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">¿Qué dato recibió?</text>
+  </g>
+  <path d="M384 328 h52" stroke="#5477B8" stroke-width="8" stroke-linecap="round"/>
+  <path d="M435 315 l22 13-22 13z" fill="#5477B8"/>
+  <g>
+    <rect x="450" y="180" width="320" height="300" rx="24" fill="#EAF0FB" stroke="#C8D6EB" stroke-width="3"/>
+    <circle cx="610" cy="245" r="48" fill="#FFFFFF"/>
+    <rect x="589" y="224" width="42" height="42" rx="9" fill="#5477B8"/>
+    <circle cx="610" cy="245" r="7" fill="#FFFFFF"/>
+    <path d="M582 229 q-13 16 0 32 M638 229 q13 16 0 32" fill="none" stroke="#5477B8" stroke-width="5" stroke-linecap="round"/>
+    <text x="496" y="332" fill="#16324F" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700">2. EL SENSOR AVISA</text>
+    <text x="497" y="373" fill="#526579" font-family="Segoe UI, Arial, sans-serif" font-size="20">“Hay algo al frente”.</text>
+    <text x="497" y="414" fill="#526579" font-family="Segoe UI, Arial, sans-serif" font-size="18">No informa qué hay a los lados.</text>
+    <text x="497" y="446" fill="#5477B8" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">¿Qué puede saber?</text>
+  </g>
+  <path d="M784 328 h52" stroke="#5477B8" stroke-width="8" stroke-linecap="round"/>
+  <path d="M835 315 l22 13-22 13z" fill="#5477B8"/>
+  <g>
+    <rect x="850" y="180" width="300" height="300" rx="24" fill="#E9F5F3" stroke="#B9DED8" stroke-width="3"/>
+    <circle cx="1000" cy="245" r="48" fill="#FFFFFF"/>
+    <path d="M976 239 h48 M1000 215 v60" stroke="#2A9D8F" stroke-width="7" stroke-linecap="round"/>
+    <text x="895" y="332" fill="#16324F" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700">3. UNA REGLA</text>
+    <text x="884" y="373" fill="#526579" font-family="Segoe UI, Arial, sans-serif" font-size="19">SI hay objeto adelante,</text>
+    <text x="884" y="403" fill="#526579" font-family="Segoe UI, Arial, sans-serif" font-size="19">ENTONCES espera.</text>
+    <text x="884" y="446" fill="#2A9D8F" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">¿Qué instrucción?</text>
+  </g>
+  <rect x="130" y="525" width="940" height="82" rx="20" fill="#16324F"/>
+  <text x="600" y="560" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="700">EL SENSOR DA UNA PISTA. LA PERSONA PROGRAMA LA REGLA.</text>
+  <text x="600" y="589" text-anchor="middle" fill="#D9EAF4" font-family="Segoe UI, Arial, sans-serif" font-size="18">Si la señal no está clara, el robot puede esperar o pedir ayuda.</text>
+</svg>

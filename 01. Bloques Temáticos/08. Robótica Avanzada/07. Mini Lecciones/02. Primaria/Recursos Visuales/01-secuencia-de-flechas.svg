@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Programa el camino con flechas</title>
+  <desc id="desc">Una secuencia de flechas guía un robot desde la salida hasta una estrella en una cuadrícula.</desc>
+  <rect width="1200" height="675" fill="#F4F7FB"/>
+  <rect width="1200" height="112" fill="#16324F"/>
+  <text x="54" y="52" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700">PROGRAMA EL CAMINO</text>
+  <text x="54" y="88" fill="#D9EAF4" font-family="Segoe UI, Arial, sans-serif" font-size="22">Primero ordena. Después prueba.</text>
+  <rect x="48" y="145" width="510" height="470" rx="24" fill="#FFFFFF" stroke="#D8E2ED" stroke-width="3"/>
+  <text x="80" y="190" fill="#16324F" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700">LAS INSTRUCCIONES</text>
+  <rect x="78" y="215" width="450" height="92" rx="16" fill="#E9F5F3"/>
+  <circle cx="115" cy="261" r="23" fill="#2A9D8F"/>
+  <text x="108" y="269" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">1</text>
+  <text x="155" y="253" fill="#16324F" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700">AVANZA DOS CASILLAS</text>
+  <text x="157" y="283" fill="#2A9D8F" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="700">↑   ↑</text>
+  <rect x="78" y="327" width="450" height="92" rx="16" fill="#FFF4D6"/>
+  <circle cx="115" cy="373" r="23" fill="#E9A938"/>
+  <text x="108" y="381" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">2</text>
+  <text x="155" y="365" fill="#16324F" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700">GIRA A LA DERECHA</text>
+  <text x="157" y="395" fill="#C77C14" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700">↱</text>
+  <rect x="78" y="439" width="450" height="92" rx="16" fill="#EAF0FB"/>
+  <circle cx="115" cy="485" r="23" fill="#5477B8"/>
+  <text x="108" y="493" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">3</text>
+  <text x="155" y="477" fill="#16324F" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700">AVANZA DOS CASILLAS</text>
+  <text x="157" y="507" fill="#5477B8" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="700">↑   ↑</text>
+  <text x="82" y="570" fill="#526579" font-family="Segoe UI, Arial, sans-serif" font-size="19">El orden de las tarjetas importa.</text>
+  <rect x="585" y="145" width="567" height="470" rx="24" fill="#FFFFFF" stroke="#D8E2ED" stroke-width="3"/>
+  <text x="622" y="190" fill="#16324F" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700">SIGUE LA SECUENCIA</text>
+  <g fill="#F8FAFC" stroke="#C9D5E2" stroke-width="3">
+    <rect x="710" y="215" width="120" height="120"/><rect x="830" y="215" width="120" height="120"/><rect x="950" y="215" width="120" height="120"/>
+    <rect x="710" y="335" width="120" height="120"/><rect x="830" y="335" width="120" height="120"/><rect x="950" y="335" width="120" height="120"/>
+    <rect x="710" y="455" width="120" height="120"/><rect x="830" y="455" width="120" height="120"/><rect x="950" y="455" width="120" height="120"/>
+  </g>
+  <path d="M770 515 L770 275 L1010 275" fill="none" stroke="#2A9D8F" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#2A9D8F">
+    <path d="M770 363 l-13 22 h26z"/><path d="M770 303 l-13 22 h26z"/><path d="M890 275 l-22 -13 v26z"/><path d="M950 275 l-22 -13 v26z"/>
+  </g>
+  <circle cx="770" cy="515" r="26" fill="#5477B8" stroke="#FFFFFF" stroke-width="5"/>
+  <text x="746" y="585" fill="#5477B8" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">INICIO</text>
+  <path d="M1010 239 l10 21 23 3-17 16 4 23-20-11-20 11 4-23-17-16 23-3z" fill="#F4C95D" stroke="#D79B1E" stroke-width="3"/>
+  <text x="982" y="310" fill="#A66E0B" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">META</text>
+</svg>
