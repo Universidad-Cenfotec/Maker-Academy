@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">El robot recibe pistas</title>
+  <desc id="desc">Una tarjeta con una superficie clara u oscura representa una pista. El grupo piensa si el robot debería esperar o pedir ayuda.</desc>
+  <rect width="1200" height="675" fill="#F4F7FB"/>
+  <rect width="1200" height="116" fill="#16324F"/>
+  <text x="54" y="52" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700">EL ROBOT RECIBE PISTAS</text>
+  <text x="54" y="88" fill="#D9EAF4" font-family="Segoe UI, Arial, sans-serif" font-size="22">Una pista ayuda, pero no cuenta todo.</text>
+
+  <rect x="48" y="145" width="334" height="470" rx="24" fill="#FFFFFF" stroke="#D8E2ED" stroke-width="3"/>
+  <text x="82" y="194" fill="#16324F" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">UNA PISTA</text>
+  <rect x="91" y="225" width="248" height="145" rx="18" fill="#FFF4D6"/>
+  <rect x="115" y="251" width="92" height="92" rx="12" fill="#FFFFFF" stroke="#E9A938" stroke-width="4"/>
+  <circle cx="161" cy="297" r="25" fill="#F4C95D"/>
+  <path d="M161 259v-12m0 100v-12m38-38h12m-100 0h12m65-27 9-9m-72 72 9-9m54 0 9 9m-72-72 9 9" stroke="#D79B1E" stroke-width="4" stroke-linecap="round"/>
+  <rect x="228" y="251" width="87" height="92" rx="12" fill="#526579"/>
+  <circle cx="272" cy="297" r="25" fill="#26394D"/>
+  <text x="215" y="410" text-anchor="middle" fill="#526579" font-family="Segoe UI, Arial, sans-serif" font-size="18">CLARO / OSCURO</text>
+  <text x="82" y="484" fill="#526579" font-family="Segoe UI, Arial, sans-serif" font-size="18">La tarjeta representa</text>
+  <text x="82" y="512" fill="#526579" font-family="Segoe UI, Arial, sans-serif" font-size="18">información, no un sensor real.</text>
+  <path d="M343 296h68" stroke="#E9A938" stroke-width="8" stroke-linecap="round"/>
+  <path d="M410 282l24 14-24 14z" fill="#E9A938"/>
+
+  <rect x="435" y="145" width="334" height="470" rx="24" fill="#FFFFFF" stroke="#D8E2ED" stroke-width="3"/>
+  <text x="469" y="194" fill="#16324F" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">EL ROBOT RECIBE</text>
+  <g transform="translate(535 257)">
+    <path d="M88 0v-25m-35 25L40-20m96 20 13-20" stroke="#5477B8" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="88" cy="-27" r="8" fill="#F4C95D"/>
+    <rect x="14" y="0" width="148" height="150" rx="34" fill="#EAF0FB" stroke="#5477B8" stroke-width="6"/>
+    <rect x="39" y="37" width="98" height="44" rx="20" fill="#FFFFFF"/>
+    <circle cx="68" cy="59" r="8" fill="#5477B8"/><circle cx="108" cy="59" r="8" fill="#5477B8"/>
+    <path d="M64 104h48" stroke="#5477B8" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="52" cy="162" r="12" fill="#16324F"/><circle cx="124" cy="162" r="12" fill="#16324F"/>
+  </g>
+  <path d="M495 488h204" stroke="#D8E2ED" stroke-width="3" stroke-dasharray="8 10"/>
+  <text x="602" y="538" text-anchor="middle" fill="#526579" font-family="Segoe UI, Arial, sans-serif" font-size="18">Una pista no lo dice todo.</text>
+
+  <rect x="822" y="145" width="330" height="470" rx="24" fill="#FFFFFF" stroke="#D8E2ED" stroke-width="3"/>
+  <text x="856" y="194" fill="#16324F" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">¿QUÉ HACEMOS?</text>
+  <rect x="858" y="230" width="256" height="120" rx="18" fill="#E9F5F3"/>
+  <circle cx="912" cy="290" r="34" fill="#2A9D8F"/>
+  <path d="M903 274v32m18-32v32" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
+  <text x="970" y="298" fill="#16324F" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="700">ESPERAR</text>
+  <rect x="858" y="376" width="256" height="120" rx="18" fill="#FFF4D6"/>
+  <circle cx="912" cy="436" r="34" fill="#E9A938"/>
+  <text x="912" y="448" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700">?</text>
+  <text x="970" y="430" fill="#16324F" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">PEDIR</text>
+  <text x="970" y="456" fill="#16324F" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">AYUDA</text>
+  <text x="856" y="548" fill="#526579" font-family="Segoe UI, Arial, sans-serif" font-size="18">El grupo elige una respuesta.</text>
+</svg>
