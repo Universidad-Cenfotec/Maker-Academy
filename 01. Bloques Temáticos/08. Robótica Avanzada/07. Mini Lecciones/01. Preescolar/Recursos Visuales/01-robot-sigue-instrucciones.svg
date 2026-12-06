@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">El robot sigue instrucciones</title>
+  <desc id="desc">Tres tarjetas muestran avanzar, girar y parar. Un robot de papel sigue un camino corto hasta una estrella.</desc>
+  <rect width="1200" height="675" fill="#F4F7FB"/>
+  <rect width="1200" height="116" fill="#16324F"/>
+  <text x="54" y="52" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700">EL ROBOT SIGUE INSTRUCCIONES</text>
+  <text x="54" y="88" fill="#D9EAF4" font-family="Segoe UI, Arial, sans-serif" font-size="22">Una tarjeta a la vez. El orden importa.</text>
+
+  <rect x="48" y="145" width="460" height="470" rx="24" fill="#FFFFFF" stroke="#D8E2ED" stroke-width="3"/>
+  <text x="80" y="193" fill="#16324F" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700">TARJETAS</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-weight="700" text-anchor="middle">
+    <rect x="78" y="220" width="126" height="268" rx="20" fill="#E9F5F3"/>
+    <circle cx="141" cy="310" r="44" fill="#2A9D8F"/>
+    <path d="M141 278v60m-23-23 23-25 23 25" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="141" y="414" fill="#16324F" font-size="20">AVANZA</text>
+
+    <rect x="215" y="220" width="126" height="268" rx="20" fill="#FFF4D6"/>
+    <circle cx="278" cy="310" r="44" fill="#E9A938"/>
+    <path d="M250 338v-28q0-24 24-24h28m-15-15 16 15-16 15" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="278" y="414" fill="#16324F" font-size="20">GIRA</text>
+
+    <rect x="352" y="220" width="126" height="268" rx="20" fill="#FCE9E8"/>
+    <circle cx="415" cy="310" r="44" fill="#D65A56"/>
+    <rect x="391" y="286" width="48" height="48" rx="7" fill="#FFFFFF"/>
+    <text x="415" y="414" fill="#16324F" font-size="20">ALTO</text>
+  </g>
+  <text x="80" y="548" fill="#526579" font-family="Segoe UI, Arial, sans-serif" font-size="19">Mira. Elige. Sigue el orden.</text>
+
+  <rect x="535" y="145" width="617" height="470" rx="24" fill="#FFFFFF" stroke="#D8E2ED" stroke-width="3"/>
+  <text x="575" y="193" fill="#16324F" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700">UN CAMINO CORTO</text>
+  <path d="M665 502h170V360h220" fill="none" stroke="#BFE6DC" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M665 502h170V360h220" fill="none" stroke="#2A9D8F" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M760 502l-18-14v28zM835 424l-14 18h28zM992 360l-18-14v28z" fill="#2A9D8F"/>
+  <circle cx="665" cy="502" r="20" fill="#5477B8" stroke="#FFFFFF" stroke-width="5"/>
+  <text x="620" y="552" fill="#5477B8" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">INICIO</text>
+  <path d="M1055 286l12 24 27 4-20 19 5 27-24-13-24 13 5-27-20-19 27-4z" fill="#F4C95D" stroke="#D79B1E" stroke-width="3"/>
+  <text x="1024" y="388" fill="#A66E0B" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">LLEGADA</text>
+  <g transform="translate(646 446)">
+    <rect x="0" y="15" width="42" height="34" rx="10" fill="#5477B8"/>
+    <rect x="8" y="0" width="26" height="22" rx="9" fill="#5477B8"/>
+    <circle cx="16" cy="10" r="3" fill="#FFFFFF"/><circle cx="26" cy="10" r="3" fill="#FFFFFF"/>
+    <path d="M21 0v-10m-7 10-5-7m19 7 5-7" stroke="#5477B8" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="12" cy="52" r="5" fill="#16324F"/><circle cx="31" cy="52" r="5" fill="#16324F"/>
+  </g>
+</svg>
