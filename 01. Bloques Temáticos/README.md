@@ -23,15 +23,15 @@ Los bloques ayudan a responder preguntas como:
 
 | Bloque  | Nombre                                       | Enfoque principal                                                                                                   |
 | ------- | -------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
-| **B01** | Fundamentos del Pensamiento Maker            | Cultura maker, diseño centrado en usuario, prototipado, colaboración, documentación y aprendizaje del error.        |
-| **B02** | Fabricación Digital                          | Diseño 2D/3D, impresión 3D, corte láser, archivos digitales, materiales, ensamblajes y prototipado.                 |
-| **B03** | Electrónica para Makers                      | Electricidad básica, componentes, circuitos, protoboard, sensores, actuadores y medición.                           |
-| **B04** | Programación y Microcontroladores            | Programación aplicada a placas, entradas y salidas, sensores, actuadores, Arduino, micro:bit y ESP32.               |
-| **B05** | Robótica                                     | Robots móviles, motores, sensores, movimiento, rutas, navegación, obstáculos y retos robóticos.                     |
-| **B06** | IoT y Conectividad                           | Dispositivos conectados, ESP32, Wi-Fi, Bluetooth, datos en la nube, dashboards y automatización.                    |
-| **B07** | Proyectos Innovadores y Creatividad Digital  | Productos funcionales, instalaciones interactivas, arte tecnológico, juegos, documentación y pitch.                 |
+| **B01** | [Fundamentos del Pensamiento Maker](01.%20Pensamiento%20Maker/README.md) | Cultura maker, diseño centrado en usuario, prototipado, colaboración, documentación y aprendizaje del error. |
+| **B02** | [Fabricación Digital](02.%20Fabricaci%C3%B3n%20Digital/README.md) | Diseño 2D/3D, impresión 3D, corte láser, archivos digitales, materiales, ensamblajes y prototipado. |
+| **B03** | [Electrónica para Makers](03.%20Electr%C3%B3nica%20Maker/00.README.md) | Electricidad básica, componentes, circuitos, protoboard, sensores, actuadores y medición. |
+| **B04** | [Programación y Microcontroladores](04.%20Microcontroladores/README.md) | Programación aplicada a placas, entradas y salidas, sensores, actuadores, Arduino, micro:bit y ESP32. |
+| **B05** | [Robótica](05.%20Rob%C3%B3tica/README.md) | Robots móviles, motores, sensores, movimiento, rutas, navegación, obstáculos y retos robóticos. |
+| **B06** | [IoT y Conectividad](06.%20IoT%20y%20Conectividad/00.%20README.md) | Dispositivos conectados, ESP32, Wi-Fi, Bluetooth, datos en la nube, dashboards y automatización. |
+| **B07** | [Proyectos Innovadores y Creatividad Digital](07.%20Creatividad%20Digital/README.md) | Productos funcionales, instalaciones interactivas, arte tecnológico, juegos, documentación y pitch. |
 | **B08** | [Robótica Avanzada y Desafíos de Programación](08.%20Rob%C3%B3tica%20Avanzada/00.%20README.md) | Sumobot, control preciso, navegación, estrategias de competencia e introducción conceptual a IA; incluye mini-lecciones para Preescolar, Primaria y Secundaria y prácticas guiadas. |
-| **B09** | [Programación](09.%20Programaci%C3%B3n/README.md) | Algoritmos, programación por bloques y progresión hacia Python; primera entrega en revisión.                  |
+| **B09** | [Programación](09.%20Programaci%C3%B3n/00.%20README.md) | Algoritmos, programación por bloques y progresión hacia Python; primera entrega en revisión. |
 
 ---
 
