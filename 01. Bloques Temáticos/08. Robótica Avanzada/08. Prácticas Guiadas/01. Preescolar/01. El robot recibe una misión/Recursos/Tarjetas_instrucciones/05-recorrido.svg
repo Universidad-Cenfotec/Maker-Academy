@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 500" role="img" aria-labelledby="title desc">
+  <title id="title">Recorrido de papel entre inicio y destino</title>
+  <desc id="desc">Una línea recta conecta una bandera de inicio con una estrella de destino; el esquema no expresa una distancia real.</desc>
+  <rect width="1100" height="500" rx="36" fill="#F4F7FB"/>
+  <rect x="35" y="35" width="1030" height="430" rx="28" fill="#FFFFFF" stroke="#D8E2ED" stroke-width="5"/>
+  <path d="M220 280h650" stroke="#BFE6DC" stroke-width="70" stroke-linecap="round"/>
+  <path d="M220 280h650" stroke="#2A9D8F" stroke-width="12" stroke-linecap="round" stroke-dasharray="4 28"/>
+  <g transform="translate(170 200)">
+    <path d="M0 0v160" stroke="#5477B8" stroke-width="14" stroke-linecap="round"/>
+    <path d="M10 8h100l-28 33 28 33H10z" fill="#5477B8"/>
+  </g>
+  <path d="M870 170l27 54 60 9-44 42 10 60-53-28-53 28 10-60-44-42 60-9z" fill="#F4C95D" stroke="#D79B1E" stroke-width="6" stroke-linejoin="round"/>
+  <text x="220" y="410" text-anchor="middle" fill="#16324F" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="700">INICIO</text>
+  <text x="870" y="410" text-anchor="middle" fill="#16324F" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="700">DESTINO</text>
+  <text x="550" y="100" text-anchor="middle" fill="#526579" font-family="Segoe UI, Arial, sans-serif" font-size="28">ENSAYO EN PAPEL · NO ES UNA MEDIDA DEL ROBOT</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 500" role="img" aria-labelledby="title desc">
+  <title id="title">Tarjeta AVANZAR</title>
+  <desc id="desc">Una flecha grande apunta hacia delante sobre un fondo verde claro.</desc>
+  <rect width="700" height="500" rx="36" fill="#E9F5F3"/>
+  <rect x="18" y="18" width="664" height="464" rx="28" fill="none" stroke="#2A9D8F" stroke-width="8"/>
+  <circle cx="350" cy="205" r="118" fill="#2A9D8F"/>
+  <path d="M350 115v170m-76-76 76-82 76 82" fill="none" stroke="#FFFFFF" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="350" y="424" text-anchor="middle" fill="#16324F" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="700">AVANZAR</text>
+</svg>

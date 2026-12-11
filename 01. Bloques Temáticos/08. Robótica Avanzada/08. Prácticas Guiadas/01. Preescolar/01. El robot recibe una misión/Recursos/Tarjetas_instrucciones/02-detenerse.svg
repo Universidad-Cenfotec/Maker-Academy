@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 500" role="img" aria-labelledby="title desc">
+  <title id="title">Tarjeta DETENERSE</title>
+  <desc id="desc">Un símbolo de alto blanco aparece en un círculo rojo sobre fondo rosado claro.</desc>
+  <rect width="700" height="500" rx="36" fill="#FCE9E8"/>
+  <rect x="18" y="18" width="664" height="464" rx="28" fill="none" stroke="#D65A56" stroke-width="8"/>
+  <circle cx="350" cy="205" r="118" fill="#D65A56"/>
+  <rect x="296" y="151" width="108" height="108" rx="14" fill="#FFFFFF"/>
+  <text x="350" y="424" text-anchor="middle" fill="#16324F" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700">DETENERSE</text>
+</svg>

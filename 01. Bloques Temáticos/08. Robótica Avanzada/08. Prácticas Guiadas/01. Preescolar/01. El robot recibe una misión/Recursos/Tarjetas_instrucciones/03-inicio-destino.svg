@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" role="img" aria-labelledby="title desc">
+  <title id="title">Tarjetas INICIO y DESTINO</title>
+  <desc id="desc">Una bandera azul marca el inicio y una estrella dorada marca el destino.</desc>
+  <rect width="1000" height="500" rx="36" fill="#F4F7FB"/>
+  <rect x="20" y="20" width="960" height="460" rx="28" fill="#FFFFFF" stroke="#D8E2ED" stroke-width="6"/>
+  <g transform="translate(250 190)">
+    <path d="M0 0v165" stroke="#5477B8" stroke-width="16" stroke-linecap="round"/>
+    <path d="M10 8h130l-34 40 34 40H10z" fill="#5477B8"/>
+    <text x="65" y="250" text-anchor="middle" fill="#16324F" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="700">INICIO</text>
+  </g>
+  <path d="M710 145l34 69 76 11-55 54 13 76-68-36-68 36 13-76-55-54 76-11z" fill="#F4C95D" stroke="#D79B1E" stroke-width="8" stroke-linejoin="round"/>
+  <text x="710" y="440" text-anchor="middle" fill="#16324F" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="700">DESTINO</text>
+</svg>
