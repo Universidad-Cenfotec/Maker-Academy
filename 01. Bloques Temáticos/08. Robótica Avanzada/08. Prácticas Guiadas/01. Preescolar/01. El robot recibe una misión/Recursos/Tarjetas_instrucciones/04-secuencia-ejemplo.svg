@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 500" role="img" aria-labelledby="title desc">
+  <title id="title">Ejemplo de secuencia: avanzar y detenerse</title>
+  <desc id="desc">Primero se muestra AVANZAR y luego DETENERSE.</desc>
+  <rect width="1100" height="500" rx="36" fill="#F4F7FB"/>
+  <text x="550" y="76" text-anchor="middle" fill="#16324F" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="700">UN PLAN CORTO</text>
+  <rect x="70" y="125" width="400" height="290" rx="28" fill="#E9F5F3" stroke="#2A9D8F" stroke-width="6"/>
+  <circle cx="270" cy="245" r="78" fill="#2A9D8F"/>
+  <path d="M270 190v112m-49-49 49-53 49 53" fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="270" y="375" text-anchor="middle" fill="#16324F" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="700">AVANZAR</text>
+  <path d="M500 270h100" stroke="#5477B8" stroke-width="14" stroke-linecap="round"/>
+  <path d="M595 244l42 26-42 26z" fill="#5477B8"/>
+  <rect x="650" y="125" width="380" height="290" rx="28" fill="#FCE9E8" stroke="#D65A56" stroke-width="6"/>
+  <circle cx="840" cy="245" r="78" fill="#D65A56"/>
+  <rect x="812" y="217" width="56" height="56" rx="8" fill="#FFFFFF"/>
+  <text x="840" y="375" text-anchor="middle" fill="#16324F" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700">DETENERSE</text>
+</svg>
