@@ -1,19 +1,17 @@
 # Recursos visuales — El robot recibe una misión
 
-Tarjetas imprimibles y apoyos de baja carga verbal para preparar la misión. Están diseñados con la paleta azul, verde y dorada usada en recursos de Robótica Avanzada. Sus símbolos representan instrucciones y marcas del recorrido; **no representan una imagen del CenfoBot/Sumobot ni sensores o funciones del equipo**.
-
-## Tarjetas de instrucciones
+Las tarjetas imprimibles se guardan en la carpeta común [`Recursos visuales/Robótica Avanzada/Tarjetas imprimibles/Preescolar`](../../../../../../Recursos%20visuales/Rob%C3%B3tica%20Avanzada/Tarjetas%20imprimibles/Preescolar/). La práctica las muestra junto a cada paso para que el docente no tenga que buscarlas por separado.
 
 | Recurso | Vista previa | Uso |
 |---|---|---|
-| [AVANZAR](Tarjetas_instrucciones/01-avanzar.svg) | ![Tarjeta AVANZAR](Tarjetas_instrucciones/01-avanzar.svg) | Una señal visual de avance; no indica distancia o duración. |
-| [DETENERSE](Tarjetas_instrucciones/02-detenerse.svg) | ![Tarjeta DETENERSE](Tarjetas_instrucciones/02-detenerse.svg) | Señal de alto para terminar el movimiento. |
-| [INICIO y DESTINO](Tarjetas_instrucciones/03-inicio-destino.svg) | ![Tarjetas de inicio y destino](Tarjetas_instrucciones/03-inicio-destino.svg) | Marcas para el modelo de papel. |
-| [Secuencia de ejemplo](Tarjetas_instrucciones/04-secuencia-ejemplo.svg) | ![Ejemplo de secuencia](Tarjetas_instrucciones/04-secuencia-ejemplo.svg) | Muestra AVANZAR seguido de DETENERSE. |
-| [Recorrido](Tarjetas_instrucciones/05-recorrido.svg) | ![Recorrido entre inicio y destino](Tarjetas_instrucciones/05-recorrido.svg) | Representa un camino dibujado, no una trayectoria garantizada del robot real. |
-| [Anticipar y comparar](Tarjetas_instrucciones/06-anticipar-comparar.svg) | ![Comparación de predicción y observación](Tarjetas_instrucciones/06-anticipar-comparar.svg) | Espacio visual para conversar sobre lo esperado y lo observado. |
+| [AVANZAR](../../../../../../Recursos%20visuales/Rob%C3%B3tica%20Avanzada/Tarjetas%20imprimibles/Preescolar/01-avanzar.svg) | ![Tarjeta AVANZAR](../../../../../../Recursos%20visuales/Rob%C3%B3tica%20Avanzada/Tarjetas%20imprimibles/Preescolar/01-avanzar.svg) | Una señal visual de avance; no indica distancia o duración. |
+| [DETENERSE](../../../../../../Recursos%20visuales/Rob%C3%B3tica%20Avanzada/Tarjetas%20imprimibles/Preescolar/02-detenerse.svg) | ![Tarjeta DETENERSE](../../../../../../Recursos%20visuales/Rob%C3%B3tica%20Avanzada/Tarjetas%20imprimibles/Preescolar/02-detenerse.svg) | Señal de alto para terminar el movimiento. |
+| [INICIO y DESTINO](../../../../../../Recursos%20visuales/Rob%C3%B3tica%20Avanzada/Tarjetas%20imprimibles/Preescolar/03-inicio-destino.svg) | ![Tarjetas de inicio y destino](../../../../../../Recursos%20visuales/Rob%C3%B3tica%20Avanzada/Tarjetas%20imprimibles/Preescolar/03-inicio-destino.svg) | Marcas para el modelo de papel. |
+| [Secuencia de ejemplo](../../../../../../Recursos%20visuales/Rob%C3%B3tica%20Avanzada/Tarjetas%20imprimibles/Preescolar/04-secuencia-ejemplo.svg) | ![Ejemplo de secuencia](../../../../../../Recursos%20visuales/Rob%C3%B3tica%20Avanzada/Tarjetas%20imprimibles/Preescolar/04-secuencia-ejemplo.svg) | Muestra AVANZAR seguido de DETENERSE. |
+| [Recorrido](../../../../../../Recursos%20visuales/Rob%C3%B3tica%20Avanzada/Tarjetas%20imprimibles/Preescolar/05-recorrido.svg) | ![Recorrido entre inicio y destino](../../../../../../Recursos%20visuales/Rob%C3%B3tica%20Avanzada/Tarjetas%20imprimibles/Preescolar/05-recorrido.svg) | Representa un camino dibujado, no una trayectoria garantizada del robot real. |
+| [Anticipar y comparar](../../../../../../Recursos%20visuales/Rob%C3%B3tica%20Avanzada/Tarjetas%20imprimibles/Preescolar/06-anticipar-comparar.svg) | ![Comparación de predicción y observación](../../../../../../Recursos%20visuales/Rob%C3%B3tica%20Avanzada/Tarjetas%20imprimibles/Preescolar/06-anticipar-comparar.svg) | Espacio visual para conversar sobre lo esperado y lo observado. |
 
-Imprima en tamaño grande, con contraste suficiente y sin reducir el símbolo. La persona docente puede recortar las tarjetas y reutilizarlas; no son piezas para conectar a un robot.
+Imprima en tamaño grande, con contraste suficiente y sin reducir el símbolo. La persona docente puede recortar las tarjetas y reutilizarlas; no son piezas para conectar a un robot. Los símbolos representan instrucciones y marcas del recorrido; **no representan el CenfoBot/Sumobot ni sensores o funciones del equipo**.
 
 ## Imagen maestra del personaje Sumobot
 
